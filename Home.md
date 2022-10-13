@@ -7,6 +7,6 @@ Here is where I will be putting documentation and information about this project
 
 Current development status:
 
-Active 
+Demotivated (give me ideas please) 
 
-(as of: 30/9/2022)
+(as of: 12/10/2022)
